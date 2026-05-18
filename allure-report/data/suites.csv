@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","12903","Locked user validation","","2026-05-17","passed","2026-05-17","","q1-locked-user.spec.js","",""
+"","15953","Performance glitch user full checkout flow","","2026-05-18","passed","2026-05-18","","q3-performance-user.spec.js","",""
+"","6836","Standard user full purchase flow with validation","","2026-05-18","passed","2026-05-18","","q2-standard-user.spec.js","",""
