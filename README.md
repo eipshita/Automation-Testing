@@ -9,7 +9,7 @@ This project is an end-to-end **Automation Testing Framework** covering both UI 
 - Allure Report (Test reporting)
 
 # Languages Used:
--JavaScript
+- JavaScript
 
 # Installation Steps:
 - Clone Repository using URL : "https://github.com/eipshita/Automation-Testing.git"
